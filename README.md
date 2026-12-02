@@ -306,6 +306,7 @@ List of curated UI libraries, templates and inspirations
 | Name       | Repository                               | Website                              | PRO | Favorite |
 |------------|------------------------------------------|--------------------------------------|-----|----------|
 | AIDesigner |                                          | <https://www.aidesigner.ai/docs/mcp> | YES | -        |
+| Kite       |                                          | <https://kite.new>                   | -   | -        |
 | OpenDesign | <https://github.com/nexu-io/open-design> | <https://open-design.ai>             | -   | -        |
 
 #### Resources
