@@ -44,7 +44,7 @@ jobs:
         with:
           path: pr
           persist-credentials: false
-      - uses: rvben/rumdl@v0.3.11
+      - uses: rvben/rumdl@v0.4.0
         with:
           config: .rumdl.toml
           command: fmt-check
