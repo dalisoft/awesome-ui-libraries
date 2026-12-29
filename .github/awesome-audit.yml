@@ -1,0 +1,47 @@
+# .github/awesome-audit.yml for dalisoft/awesome-ui-libraries
+authorized_access:
+  - dalisoft
+  - dependabot[bot]
+minimum_account_age: 60 # days
+minimum_project_age: 45 # days
+auto_close_project_age: 15 # auto-reject & close PRs for projects <= 15d old
+minimum_github_stars: 20
+require_starred: true
+require_branch_up_to_date: warn # warn (optional/preferred) | fail | off
+signed_commits: true
+auto_merge_min_score: 0.87
+reject_max_score: 0.38
+
+pr:
+  presets: conventional-commits
+  title: check    # check | skip (default: skip)
+  commits: skip   # check | skip (default: skip)
+  branch: skip    # check | skip (default: skip)
+
+reviewer:
+  name: Davlatjon Shavkatov
+  email: opensource@dalisoft.uz
+  on_behalf_of: Dav
+  url: https://github.com/dalisoft
+
+models:
+  vision: gpt-6-luna
+  vision_reasoning_effort: high
+
+checks:
+  require_english: true
+  require_public_pricing: false
+  require_self_serve: false
+  verify_pricing_table: false
+
+criteria:
+  include: >
+    Frontend UI component library, Shadcn/Tailwind kit, animation/blocks collection,
+    dashboard/website template, CSS/styling framework, design inspiration gallery,
+    or UI design prompts/skills/official MCP
+  exclude: >
+    Backend hosting service, CLI coding agent, CMS/ERP, desktop OS utility,
+    or outdated/dead UI template
+  extra_rules:
+    - 'Must be a working frontend UI library, component kit, template, or design resource with a live website or active GitHub repo.'
+    - 'All table columns (Name, Framework, Repository, Website) must be properly filled with direct canonical links and sorted alphabetically.'
