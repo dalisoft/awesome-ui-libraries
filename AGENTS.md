@@ -22,3 +22,5 @@ Every external PR is audited automatically by `dalisoft/awesome-ci-action`. Veri
 - **Out of scope:** Backend hosting services, CLI coding agents, CMS/ERP platforms, desktop OS utilities, or outdated/dead templates.
 - **Table format:** Fill all columns (`Name`, `Framework`, `Repository`, `Website`) with direct canonical links, sorted alphabetically.
 - **Language:** Website / docs must have an English version.
+
+- **Status badges:** If an entry has a broken link, is in beta/unmaintained/deprecated/EOL, or commercial (matching the `## Status` legend in `README.md`), append the appropriate status badge right after `[Name](url)` (e.g. `⚠️`, `⛔️`, `❌`, `🛑`, `💲`). Never add `✅` (maintainer-only).
